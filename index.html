@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link
+			rel="icon"
+			type="image/png"
+			href="/assets/favicon/favicon-96x96.png"
+			sizes="96x96"
+		/>
+		<link
+			rel="icon"
+			type="image/svg+xml"
+			href="/assets/favicon/favicon.svg"
+		/>
+		<link rel="shortcut icon" href="/assets/favicon/favicon.ico" />
+		<link
+			rel="apple-touch-icon"
+			sizes="180x180"
+			href="/assets/favicon/apple-touch-icon.png"
+		/>
+		<meta name="apple-mobile-web-app-title" content="Fotogram" />
+		<link rel="manifest" href="/assets/favicon/site.webmanifest" />
+		<link rel="stylesheet" href="fonts.css" />
+		<link rel="stylesheet" href="style.css" />
+		<script src="db.js"></script>
+		<script src="templates.js"></script>
+		<script src="script.js" async></script>
+		<title>Fotogram</title>
+	</head>
+	<body onload="render()">
+		<header>
+			<a href="/">
+				<img src="./assets/img/logo.svg" alt="Fotogram" />
+			</a>
+		</header>
+		<main>
+			<h1>My personal photo album</h1>
+			<div id="gallery-container" class="gallery-container"></div>
+
+			<dialog id="my-dialog"></dialog>
+		</main>
+		<footer>
+			<img src="./assets/img/developer-akademie-logo.svg" alt="" />
+			<p>© 2023 Developer Akademie GmbH</p>
+		</footer>
+	</body>
+</html>
